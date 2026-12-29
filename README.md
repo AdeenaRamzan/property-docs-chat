@@ -2,7 +2,7 @@
 
 Ask five property documents a question. Each answer shows the section it came from, and one click opens that page with the section marked.
 
-![The chat answers a question about short term rentals, and the reader shows the rule it came from](docs/screenshot.png)
+![A street of five buildings, one for each document. The chat answers a question about Airbnb and the reader marks the rule it came from](docs/screenshot.png)
 
 It is built on [AI Connect](https://github.com/tensorpass/aiconnect), the SDK that runs a site's AI on each visitor's own AI account. This site has no AI key and no AI bill.
 
@@ -29,6 +29,7 @@ Visitor ──▶ <aiconnect-chat> ──▶ the visitor's own AI account
 | Search, BM25 over 42 sections, no AI and no database | `src/search.ts` |
 | Origin and size checks | `src/app.ts` |
 | Which section an answer rests on | `public/sources.js` |
+| The street that opens the documents | `public/street.js` |
 | Reader and cards, through the element's `renderToolResults` | `public/page.js` |
 
 ## What was measured
@@ -72,5 +73,7 @@ To use other documents, put text PDFs in `public/docs`, then run `npm run pages`
 - The answers are information from the documents, not legal advice.
 
 ## Credits
+
+Fonts: Overpass and Source Serif 4, under the SIL Open Font License (`public/fonts`).
 
 By Adeena Ramzan, built with Claude Code (Claude Opus 5.6).

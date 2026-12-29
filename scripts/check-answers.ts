@@ -74,7 +74,7 @@ mkdirSync("answers", { recursive: true });
 interface Question { question: string; expected_file: string; expected_page: number; reference_answer: string }
 
 async function check({ question, expected_file, expected_page, reference_answer }: Question, index: number) {
-  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  const page = await browser.newPage({ viewport: { width: Number(process.env.WIDTH ?? 1280), height: 900 } });
   page.on("pageerror", (error) => console.error("page error:", error.message));
   if (process.env.SDK) {
     await page.route("https://cdn.jsdelivr.net/**", (route) =>
@@ -110,7 +110,8 @@ async function check({ question, expected_file, expected_page, reference_answer 
   const cards = await page.locator(".source").evaluateAll((items) => items.map((item) => JSON.parse((item as HTMLElement).dataset.source!)));
   const cardRight = cards.some((card) => card.file === expected_file && card.page === expected_page);
   if (cards.length) await page.locator(".source").first().click();
-  await page.screenshot({ path: `answers/${index + 1}.png` });
+  await page.waitForTimeout(1200);
+  await page.screenshot({ fullPage: true, path: `answers/${index + 1}.png` });
   console.log(`${index + 1}. ${question}\n   expected: ${reference_answer}\n   answer:   ${answer.replaceAll("\n", " ")}\n   right page on a card: ${cardRight}`);
   await page.close();
   return { question, reference_answer, answer, cards, cardRight };
