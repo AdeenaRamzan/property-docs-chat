@@ -45,6 +45,8 @@ The search misses "Can an owner list their condo on Airbnb?", since the rules sa
 
 In the whole chat run, AI Connect, its guards, the tools and the page were the real ones. The wallet was a stand-in that sent the request to Gemini. One answer left out part of the rule: for cancelling the listing it gave the costs and not the 14 days notice, which its source card shows. Twenty questions on five short documents is a small test.
 
+The live site was also asked one question from an iPhone with no account, through TensorPass's free answers. It gave the right answer and the right page.
+
 ## Run it
 
 Needs Node.js 22 or newer.
