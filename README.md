@@ -63,7 +63,7 @@ To use other documents, put text PDFs in `public/docs`, then run `npm run pages`
 
 1. Import the repository in Vercel. It needs no settings and no secret.
 2. Create a TensorPass site key for the domain: `npx @tensorpass/aiconnect site-key <domain>`.
-3. Add `data-site-key="tpk_..."` to the AI Connect script tag in `public/index.html`. The key is public. With it, a visitor gets three free answers with no account.
+3. Put your key in `data-site-key` on the AI Connect script tag in `public/index.html`, in place of this site's. The key is public. With it, a visitor gets three free answers with no account.
 
 ## Limits
 
