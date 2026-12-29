@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Property documents, with the page behind each answer</title>
+    <meta name="description" content="Ask five sample property documents a question. Each answer opens the page it came from." />
+    <link rel="stylesheet" href="/style.css" />
+    <!-- Add data-site-key="tpk_..." here once the site has its domain (README, step 3). -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+    <script src="/page.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Ask the property papers</h1>
+      <p>Five sample documents, all invented. Ask a question, then open the page the answer came from.</p>
+    </header>
+    <main>
+      <section class="desk" aria-label="Document reader">
+        <label class="picker">Document <select id="document"></select></label>
+        <article id="paper" tabindex="-1" aria-live="polite"></article>
+        <nav aria-label="Pages">
+          <button id="previous" type="button">Previous</button>
+          <span id="position"></span>
+          <button id="next" type="button">Next</button>
+          <a id="original" target="_blank" rel="noopener">Open the PDF</a>
+        </nav>
+      </section>
+      <aiconnect-chat variant="inline" mcp="/api/mcp" heading="Property papers" credit
+        system="You answer questions about the property documents of this site. Search the documents before each answer and answer only from what the tools return. State the figure or the rule first, in one to three short sentences. End with the title of the document and its page, such as (Building Rules, page 2). When several documents could apply, say which one you used. When the documents do not say, tell the visitor so and do not guess. This is information from the documents, not legal advice. Answer in the visitor's language and keep the document titles in English."
+        suggestions='["Can I keep a dog at Maple Court, and what does it cost?", "Has the basement at 14 Birch Lane ever flooded?", "Can I list my Harbor View condo on Airbnb?"]'
+        tool-labels='{"search_documents": "Searching the documents", "read_page": "Reading the page"}'></aiconnect-chat>
+    </main>
+  </body>
+</html>

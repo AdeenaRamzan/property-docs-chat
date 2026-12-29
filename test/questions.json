@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How much is the monthly rent for unit 4B?",
+    "expected_file": "lease_agreement_maple_court.pdf",
+    "expected_page": 1,
+    "reference_answer": "$1,850, due on the 1st of each month"
+  },
+  {
+    "question": "What happens if I pay my rent a few days late?",
+    "expected_file": "lease_agreement_maple_court.pdf",
+    "expected_page": 1,
+    "reference_answer": "A $75 late fee if rent is not received by the end of the 5th day"
+  },
+  {
+    "question": "How much deposit do I pay before moving into Maple Court?",
+    "expected_file": "lease_agreement_maple_court.pdf",
+    "expected_page": 2,
+    "reference_answer": "$2,775, one and a half months of rent"
+  },
+  {
+    "question": "Can I keep a dog in the apartment, and what does it cost?",
+    "expected_file": "lease_agreement_maple_court.pdf",
+    "expected_page": 2,
+    "reference_answer": "Yes, one dog under 25 kg with written approval: $300 one-time fee and $35 a month"
+  },
+  {
+    "question": "What does it cost to break the lease before the year is up?",
+    "expected_file": "lease_agreement_maple_court.pdf",
+    "expected_page": 3,
+    "reference_answer": "60 days written notice and a fee equal to two months of rent"
+  },
+  {
+    "question": "How much can the rent go up when the lease is renewed?",
+    "expected_file": "lease_agreement_maple_court.pdf",
+    "expected_page": 3,
+    "reference_answer": "At most 4 percent"
+  },
+  {
+    "question": "Until what time can a neighbour play music on a Saturday night?",
+    "expected_file": "building_rules_harbor_view.pdf",
+    "expected_page": 1,
+    "reference_answer": "11 p.m. (quiet hours run 11 p.m. to 9 a.m. on Friday and Saturday nights)"
+  },
+  {
+    "question": "Is there a deposit for using the lift when I move in?",
+    "expected_file": "building_rules_harbor_view.pdf",
+    "expected_page": 2,
+    "reference_answer": "Yes, a refundable $250 elevator deposit"
+  },
+  {
+    "question": "Can an owner list their condo on Airbnb?",
+    "expected_file": "building_rules_harbor_view.pdf",
+    "expected_page": 2,
+    "reference_answer": "No. Rentals under 30 days are banned; fines are $500, then $1,000 for each further breach"
+  },
+  {
+    "question": "How many guests can I bring to the pool?",
+    "expected_file": "building_rules_harbor_view.pdf",
+    "expected_page": 3,
+    "reference_answer": "At most 2 guests per unit at one time"
+  },
+  {
+    "question": "How old is the roof at 14 Birch Lane?",
+    "expected_file": "seller_disclosure_14_birch_lane.pdf",
+    "expected_page": 1,
+    "reference_answer": "Fully replaced in 2019, with a transferable warranty until 2039"
+  },
+  {
+    "question": "Has the basement ever flooded?",
+    "expected_file": "seller_disclosure_14_birch_lane.pdf",
+    "expected_page": 2,
+    "reference_answer": "Yes, about 5 cm of water in April 2022; a sump pump was installed in May 2022 and it has stayed dry since"
+  },
+  {
+    "question": "When was the air conditioning replaced?",
+    "expected_file": "seller_disclosure_14_birch_lane.pdf",
+    "expected_page": 2,
+    "reference_answer": "2020"
+  },
+  {
+    "question": "Was the basement bathroom built with a permit?",
+    "expected_file": "seller_disclosure_14_birch_lane.pdf",
+    "expected_page": 3,
+    "reference_answer": "Unknown: a previous owner added it in 2005 and the seller does not know if it had a permit"
+  },
+  {
+    "question": "What commission does the seller pay on 77 Alder Way?",
+    "expected_file": "listing_agreement_brightmoor.pdf",
+    "expected_page": 1,
+    "reference_answer": "5 percent of the sale price, with 2.5 percent offered to a buyer's agent"
+  },
+  {
+    "question": "When does the listing expire?",
+    "expected_file": "listing_agreement_brightmoor.pdf",
+    "expected_page": 1,
+    "reference_answer": "10 July 2027"
+  },
+  {
+    "question": "Within how many days will the home appear on the MLS?",
+    "expected_file": "listing_agreement_brightmoor.pdf",
+    "expected_page": 2,
+    "reference_answer": "Within 3 business days of signing"
+  },
+  {
+    "question": "If the seller pulls out of the listing early, what do they owe?",
+    "expected_file": "listing_agreement_brightmoor.pdf",
+    "expected_page": 3,
+    "reference_answer": "14 days written notice; if within the first 60 days, documented marketing costs up to $1,200"
+  },
+  {
+    "question": "My heating stopped working in January. Who do I call?",
+    "expected_file": "tenant_faq_greenfield_properties.pdf",
+    "expected_page": 2,
+    "reference_answer": "The 24-hour emergency line on 555-0142, not the app"
+  },
+  {
+    "question": "How soon after moving out is the deposit refunded by Greenfield?",
+    "expected_file": "tenant_faq_greenfield_properties.pdf",
+    "expected_page": 3,
+    "reference_answer": "Within 14 days after the keys are returned"
+  }
+]
